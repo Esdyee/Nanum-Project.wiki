@@ -1,4 +1,4 @@
-## Material 사용 관련
+# Material 사용 관련
 
 ### mat-icon 사용하기
 
@@ -7,7 +7,7 @@
 
 _사이즈 조절은 class 추가. e.g., `class="material-icons md-18` (제공하는 최소 크기가 18px이라 `mat-body-1`과 사용 시 깨지는 문제가 있음..._
 
-## CSS 관련
+# CSS 관련
 
 ### 전역 css font 사용하기
 
