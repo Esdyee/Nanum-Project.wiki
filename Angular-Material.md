@@ -1,15 +1,11 @@
-# Material 사용 관련
-
-### mat-icon 사용하기
+# mat-icon 사용하기
 
 1. https://material.io/icons 에서 icon 검색
 1. ICON FONT 방식 중 상단 방식 사용 e.g.,`<i class="material-icons">face</i>`
 
 _사이즈 조절은 class 추가. e.g., `class="material-icons md-18` (제공하는 최소 크기가 18px이라 `mat-body-1`과 사용 시 깨지는 문제가 있음..._
 
-# CSS 관련
-
-### 전역 css font 사용하기
+# 전역 css font 사용하기
 
 ```
 // styles.scss
